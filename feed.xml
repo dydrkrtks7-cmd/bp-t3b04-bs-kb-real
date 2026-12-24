@@ -1,45 +1,20 @@
 <?xml version="1.0" encoding="UTF-8" ?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:atom="http://balsan-song-trend.program-school.online/2005/Atom">
 <channel>
-  <title><![CDATA[노래방]]></title>
-  <link>https://balsan-song-trend.program-school.online/</link>
-  <description><![CDATA[노래방 - 발산 노래방 내돈내산 관련 최신 소식 및 가이드]]></description>
-  <language>ko</language>
-  <pubDate>Wed, 10 Jun 2026 20:53:41 GMT</pubDate>
-  <lastBuildDate>Wed, 10 Jun 2026 20:53:41 GMT</lastBuildDate>
+  <title><![CDATA[화곡 화곡 하이퍼블릭 추천 가이드]]></title>
+  <link>https://balsan-song-trend.program-school.online</link>
+  <description><![CDATA[화곡 하이퍼블릭 관련 최신 뉴스, 서비스 안내, 리얼 후기 정보를 신속하게 전달하는 공식 RSS 피드입니다.]]></description>
+  <language>ko-KR</language>
+  <pubDate>Thu, 30 Jul 2026 09:39:17 GMT</pubDate>
+  <lastBuildDate>Thu, 30 Jul 2026 09:39:17 GMT</lastBuildDate>
   <atom:link href="https://balsan-song-trend.program-school.online/feed.xml" rel="self" type="application/rss+xml" />
   
     <item>
-      <title><![CDATA[발산 노래방 내돈내산]]></title>
-      <link>https://balsan-song-trend.program-school.online/posts/field_note-002-1t4e79v.html</link>
-      <guid isPermaLink="true">https://balsan-song-trend.program-school.online/posts/field_note-002-1t4e79v.html</guid>
-      <description><![CDATA[발산역 인근은 다양한 먹거리와 즐길 거리가 밀집되어 있어 많은 사람이 찾는 번화가입니다. 이곳에서 친구나 동료들과 함께 스트레스를 풀기 위해 노래방을 찾는 수요가 꾸준히 늘고 있습니다. 노래방은 단순히 노래를 부르는 공간을 넘어 일상 속의 피로를 털어내고 함께 어울릴 수 있는 소중한 공간으로 자리 잡고 있습니다. 특히 발산 지역의 노래방들은 깔끔한 시설과…]]></description>
-      <pubDate>Wed, 10 Jun 2026 00:00:00 GMT</pubDate>
-    </item>
-    
-    
-    <item>
-      <title><![CDATA[메일 인프라 신뢰 확보를 위한 DMARC(Domain-based Message Authentication) 거부 정책 설정 시기]]></title>
-      <link>https://balsan-song-trend.program-school.online/posts/normal-1.html</link>
-      <guid isPermaLink="true">https://balsan-song-trend.program-school.online/posts/normal-1.html</guid>
-      <description><![CDATA[]]></description>
-      <pubDate>Sun, 24 May 2026 00:00:00 GMT</pubDate>
-    </item>
-    
-    
-    <item>
-      <title><![CDATA[발산 노래방 내돈내산]]></title>
-      <link>https://balsan-song-trend.program-school.online/posts/review-001-1t4e79v.html</link>
-      <guid isPermaLink="true">https://balsan-song-trend.program-school.online/posts/review-001-1t4e79v.html</guid>
-      <description><![CDATA[발산 지역은 다양한 상업 시설이 밀집해 있어 저녁 시간대에 모임을 즐기기에 적합한 환경을 갖추고 있습니다. 특히 식사 후 일행과 함께 시간을 보낼 장소로 노래방을 찾는 경우가 많은데, 이때는 시설의 청결도와 접근성을 가장 먼저 확인하는 것이 좋습니다. 발산 역세권 주변으로는 대형 시설부터 소규모 시설까지 선택의 폭이 넓어 방문 목적에 맞는 장소를 고르는 안…]]></description>
-      <pubDate>Wed, 10 Jun 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[형님도 헷갈렸던 테라포밍 마스의 비너스 확장, 2인전용 최강 전략 분석]]></title>
-      <link>https://balsan-song-trend.program-school.online/posts/review-001.html</link>
-      <guid isPermaLink="true">https://balsan-song-trend.program-school.online/posts/review-001.html</guid>
-      <description><![CDATA[형님들, 오늘은 테라포밍 마스의 비너스 확장에 대해 깊이 있게 알아보겠습니다. 이 확장은 게임을 더 흥미롭게 만들면서도, 특정 2인 전략에서 게임 밸런스를 완전히 무너뜨릴 수 있습니다. ## 소개테라포밍 마스의 비너스 확장은 게임의 재미를 더욱 높여주며, 새로운 전략과]]></description>
-      <pubDate>Fri, 05 Jun 2026 00:00:00 GMT</pubDate>
+      <title><![CDATA[화곡 화곡 하이퍼블릭 추천 가이드 - 공식 홈페이지 오픈 안내]]></title>
+      <link>https://balsan-song-trend.program-school.online/</link>
+      <guid isPermaLink="true">https://balsan-song-trend.program-school.online/</guid>
+      <description><![CDATA[화곡 하이퍼블릭 관련 최신 뉴스, 서비스 안내, 리얼 후기 정보를 신속하게 전달하는 공식 RSS 피드입니다.]]></description>
+      <pubDate>Thu, 30 Jul 2026 09:39:17 GMT</pubDate>
     </item>
 </channel>
 </rss>
